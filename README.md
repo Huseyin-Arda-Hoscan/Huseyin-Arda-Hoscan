@@ -11,6 +11,7 @@ I'm an MSc student in Cybersecurity focused on network security, Zero Trust arch
 ## 🚀 Featured projects
 | Project | Description |
 |---|---|
+| [pqc-lattice-cryptography-review](https://github.com/Huseyin-Arda-Hoscan/pqc-lattice-cryptography-review) | Mathematical and architectural review of Post-Quantum Cryptography, Lattice-Based systems (Module-LWE), and NIST FIPS 203 (ML-KEM) & FIPS 204 (ML-DSA) standards |
 | [fuzzy-radac-access-control](https://github.com/Huseyin-Arda-Hoscan/fuzzy-radac-access-control) | Context- and behavior-aware adaptive network access control using fuzzy logic (PIP/PDP/PEP, iptables) on a 3-VM Vagrant testbed |
 | [ReconHunter](https://github.com/Huseyin-Arda-Hoscan/ReconHunter) | Automated bug bounty recon pipeline for subdomain discovery and smart URL categorization |
 | [AnomalyDetection](https://github.com/Huseyin-Arda-Hoscan/AnomalyDetection) | HDFS log anomaly detection with 6 ML models, GUI and PDF/Excel reporting |
